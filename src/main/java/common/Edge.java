@@ -1,0 +1,3 @@
+package common;
+
+public record Edge(int u, int v, int w) { }
